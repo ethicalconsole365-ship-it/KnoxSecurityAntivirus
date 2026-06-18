@@ -1,0 +1,5 @@
+quarantine
+sandbox
+reports
+__pycache__
+.git

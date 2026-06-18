@@ -1,0 +1,18 @@
+powershell -enc
+cmd.exe
+CreateObject
+WScript.Shell
+eval(
+base64_decode(
+shell_exec(
+system(
+exec(
+subprocess
+socket
+keylogger
+trojan
+ransomware
+malware
+virus
+payload
+backdoor

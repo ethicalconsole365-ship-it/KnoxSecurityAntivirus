@@ -1,0 +1,8 @@
+powershell -enc
+cmd.exe /c
+autorun.inf
+shutdown -s -t 0
+malware_test_string
+wget http
+base64_decode
+Invoke-Expression
